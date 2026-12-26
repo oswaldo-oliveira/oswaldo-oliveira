@@ -20,7 +20,7 @@ I've also been a Scrum Master and taught Java and Spring Boot. Right now I'm stu
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/oswaldo-oliveira/oswaldo-oliveira/main/assets/stack-mobile.svg">
-  <img src="https://raw.githubusercontent.com/oswaldo-oliveira/oswaldo-oliveira/main/assets/stack.svg" width="100%" alt="Backend: Java, Spring Boot, TypeScript, Node.js, NestJS. Frontend: React, Next.js. Cloud and data: AWS, Azure, Docker, PostgreSQL. Algorithms: Go.">
+  <img src="https://raw.githubusercontent.com/oswaldo-oliveira/oswaldo-oliveira/main/assets/stack.svg" width="100%" alt="Backend: Java, Spring Boot, TypeScript, Node.js, NestJS. Frontend: React, Next.js, React Native. Cloud and data: AWS, Azure, Docker, PostgreSQL. Algorithms: Go.">
 </picture>
 
 ## What I'm building
