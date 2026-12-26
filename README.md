@@ -1,19 +1,36 @@
-# Hello!! I'm Oswaldo Oliveira!!
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
+  <img src="assets/header.svg" width="100%" alt="Oswaldo Oliveira, full-stack developer, backend first">
+</picture>
 
-I bring 𝟐+ 𝐲𝐞𝐚𝐫𝐬 of experience 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 and 𝐢𝐧𝐭𝐞𝐠𝐫𝐚𝐭𝐢𝐧𝐠 𝐦𝐢𝐜𝐫𝐨𝐬𝐞𝐫𝐯𝐢𝐜𝐞𝐬 to power the agility and efficiency of large 𝐭𝐞𝐥𝐞𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 companies like 𝐓𝐞𝐥𝐞𝐟𝐨𝐧𝐢𝐜𝐚/𝐕𝐢𝐯𝐨 (one of the largest telecommunications companies in Latin America). Whether transforming 𝐒𝐎𝐀𝐏 services into 𝐑𝐄𝐒𝐓 𝐀𝐏𝐈𝐬 or developing new ones with 𝐍𝐨𝐝𝐞.𝐣𝐬, 𝐍𝐞𝐬𝐭𝐉𝐒, 𝐉𝐚𝐯𝐚 𝐚𝐧𝐝 𝐒𝐩𝐫𝐢𝐧𝐠 𝐁𝐨𝐨𝐭, my passion lies in crafting reliable and scalable 𝐦𝐢𝐜𝐫𝐨𝐬𝐞𝐫𝐯𝐢𝐜𝐞𝐬 𝐚𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭𝐮𝐫𝐞𝐬.
+I'm a software developer from Rio de Janeiro, Brazil, with 4+ years of experience. I build APIs and microservices with Java and Spring Boot or Node.js and NestJS, and the React front ends that use them. I started out moving SOAP services to REST for one of Latin America's largest telecoms, and later led a real estate product as full-stack tech lead.
 
-My technical toolbox is diverse, encompassing 𝐉𝐚𝐯𝐚, 𝐒𝐩𝐫𝐢𝐧𝐠 𝐁𝐨𝐨𝐭, 𝐍𝐨𝐝𝐞.𝐣𝐬, 𝐓𝐲𝐩𝐞𝐒𝐜𝐫𝐢𝐩𝐭, 𝐍𝐞𝐬𝐭𝐉𝐒, 𝐂𝐈/𝐂𝐃 𝐩𝐢𝐩𝐞𝐥𝐢𝐧𝐞𝐬, and 𝐭𝐞𝐬𝐭𝐢𝐧𝐠 𝐦𝐞𝐭𝐡𝐨𝐝𝐨𝐥𝐨𝐠𝐢𝐞𝐬. This allows me to deliver 𝐡𝐢𝐠𝐡-𝐪𝐮𝐚𝐥𝐢𝐭𝐲 code that adheres to best practices and integrates seamlessly with existing systems.
+I've also been a Scrum Master and taught Java and Spring Boot. Right now I'm studying for the AWS Solutions Architect Associate exam.
 
-Beyond technical prowess, I'm a seasoned 𝐥𝐞𝐚𝐝𝐞𝐫 and 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐜𝐚𝐭𝐨𝐫. My experience as a Scrum Master in the scholarship program has taught me the value of collaboration and fostering team success. As a Java/Spring Boot instructor, I excel at explaining complex concepts in a clear and engaging way. These experiences have instilled in me a strong foundation in 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐜𝐚𝐭𝐢𝐨𝐧, 𝐥𝐞𝐚𝐝𝐞𝐫𝐬𝐡𝐢𝐩, and 𝐭𝐞𝐚𝐦𝐰𝐨𝐫𝐤, making me a valuable asset to any team.
+<a href="https://www.linkedin.com/in/oswaldodev/"><img src="assets/linkedin.svg" height="40" alt="LinkedIn"></a>
 
-<div align="center">
-  <a href="https://github.com/oswaldo-oliveira">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=oswaldo-oliveira&show_icons=true&theme=calm&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oswaldo-oliveira&layout=compact&langs_count=7&theme=calm"/>
-</div>
+## Experience
 
----
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/experience-mobile.svg">
+  <img src="assets/experience.svg" width="100%" alt="Telecom: microservices for Vivo (Telefónica), SOAP to REST, 2022 to 2025. Health and government: backend and full-stack projects, 2025 to now. Real estate: full-stack tech lead, 2025 to now.">
+</picture>
 
-### My Skills
+## Stack
 
-[![My Skills](https://skillicons.dev/icons?i=nodejs,react,next,java,spring,nestjs,golang,docker,aws,azure)](https://skillicons.dev)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stack-mobile.svg">
+  <img src="assets/stack.svg" width="100%" alt="Backend: Java, Spring Boot, TypeScript, Node.js, NestJS. Frontend: React, Next.js. Cloud and data: AWS, Azure, Docker, PostgreSQL. Algorithms: Go.">
+</picture>
+
+## What I'm building
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/finance-mobile.svg">
+  <img src="assets/finance.svg" width="100%" alt="Finance: a personal finance app for Brazil with accounts, card invoices, budgets and goals. It matches card invoices line by line and has an MCP server so Claude can work with the data. Built with Bun, Elysia, Drizzle and React 19.">
+</picture>
+
+Finance is a private project for now. These two are public:
+
+- [data-structures-and-algorithms](https://github.com/oswaldo-oliveira/data-structures-and-algorithms): the Go code from my YouTube series on data structures and algorithms (in Portuguese)
+- [casar-me-back-end](https://github.com/oswaldo-oliveira/casar-me-back-end): early-stage wedding API in TypeScript with Fastify and Drizzle, modeling guests, invitations, RSVPs and gifts
